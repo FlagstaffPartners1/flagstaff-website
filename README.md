@@ -4,6 +4,25 @@ The public website for Flagstaff Partners. Plain HTML/CSS, hosted on **Netlify**
 **GitHub** (organization: `FlagstaffPartners1`). The domain is registered at **GoDaddy**, which also
 holds the DNS records that run company email (Microsoft 365).
 
+## First-time setup (new editors start here)
+
+Everything happens in your web browser; nothing to install, and any computer works.
+
+1. **Accept your invitation** to the `FlagstaffPartners1` organization on GitHub (check your email,
+   or go to github.com/orgs/FlagstaffPartners1/invitation). If you're reading this on GitHub,
+   you've likely done this already.
+2. **Make sure your Claude account includes Claude Code.** Not sure? Ask Madeline.
+3. **Go to claude.ai/code** and connect your GitHub account when asked. On GitHub's screen, choose
+   **FlagstaffPartners1**. If it says **Request** instead of **Install** or **Authorize**, click it
+   and let Madeline know: she approves it once, and you're in.
+4. **Pick this repository** (`FlagstaffPartners1/flagstaff-website`) and paste this as your first
+   message:
+
+   > I'm a new editor on the Flagstaff Partners website. Please read CLAUDE.md and README.md, explain
+   > in two or three sentences how making a change works, then walk me through a small practice change.
+
+That's it. From then on, just tell Claude what you want changed.
+
 ## How to make a change (no coding needed)
 
 1. Go to **claude.ai/code** and make sure you're signed in. Pick this repository
