@@ -14,9 +14,15 @@ They will review your change by clicking a preview link and then approving it. O
    - **What changed**, page by page, in plain English.
    - **What to check** on the preview (e.g. "Scroll to Operating Partners on the Team page").
    - Anything you were unsure about or assumed.
-4. Netlify automatically posts a **Deploy Preview** link on the pull request about a minute after
-   it opens. Tell the user to click it, check the page(s), and then click **Merge** if it looks
-   right. If they want changes, update the same branch; the preview refreshes automatically.
+4. **End your reply with two links, every time you open or update a pull request:**
+   - **Preview:** `https://deploy-preview-<PR number>--flagstaff-partners.netlify.app`
+     (e.g. pull request #12 → `https://deploy-preview-12--flagstaff-partners.netlify.app`).
+     Netlify builds it automatically. It's ready about a minute after the pull request opens or
+     changes; if the user sees a "not found" page, tell them to wait a moment and refresh.
+   - **Approve:** the pull request's GitHub link, where they click **Merge pull request** →
+     **Confirm merge** if the preview looks right.
+   The user has no Netlify login and doesn't need one: previews are public. If they want changes,
+   update the same branch; the preview at the same link refreshes automatically.
 5. Do not merge the pull request yourself unless the user explicitly tells you to.
 6. Before you finish, re-read every file you changed and check the "Repeated on every page" list
    below.
