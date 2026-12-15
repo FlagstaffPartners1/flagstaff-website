@@ -12,9 +12,10 @@ holds the DNS records that run company email (Microsoft 365).
    *"On the Team page, update Max's bio to: …"* or *"Add a new operating partner, Sarah Lee, with this
    bio and this photo."*
 3. Claude makes the change and opens a **pull request** (a proposed change, not yet live).
-   It will give you a link.
-4. On the pull request page, wait about a minute for Netlify to post a **Deploy Preview** link.
-   Click it: that's exactly what the site will look like with your change.
+   It gives you two links: a **preview** and the **pull request**.
+4. Open the **preview** link: that's exactly what the site will look like with your change. It takes
+   about a minute to be ready; if you see "not found," wait a moment and refresh.
+   (The preview link is also on the pull request page, under the checks, as "Deploy Preview ready.")
 5. Looks right? Click the green **Merge pull request** button, then **Confirm merge**.
    The live site updates within about a minute.
    Not right? Tell Claude what to fix; the preview refreshes on its own.
